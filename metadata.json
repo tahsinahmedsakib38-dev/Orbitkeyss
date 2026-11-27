@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Keyboard APK Builder & GitHub Uploader",
+  "description": "Audit, fix, preview, and publish the Orbit বাংলা Android keyboard project with GitHub Actions workflow to build APKs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
